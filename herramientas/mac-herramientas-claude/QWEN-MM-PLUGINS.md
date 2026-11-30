@@ -43,13 +43,10 @@ No escribir claves en el chat. En el Mac, en la terminal:
 
     bash install.sh configure DASHSCOPE_API_KEY="..."
 
-## "Junto con otro"
-Pendiente de aclarar con el usuario con cual de los otros quiere integrarlo
-(FreeLLMAPI, ponytail, lemo-opuscar, skilspector, agent-reach u otro). Idea no
-verificada: FreeLLMAPI ofrece un endpoint tipo OpenAI en localhost:3001/v1;
-NO esta comprobado que Qwen-MM-Plugins pueda apuntar a el, hay que mirar
-docs/en/configuration.md (variables de endpoint) antes de afirmarlo.
-Antes de instalar cualquier skill o plugin nuevo, se puede pasar por skilspector.
+## Independiente
+Se instala por separado, igual que las demas herramientas del paquete. No se
+integra con ninguna otra. (Antes de instalar cualquier skill o plugin nuevo se
+puede pasar por skilspector.)
 
 ## Comprobar si ya esta instalado
     ls ~/.qwen-mm-plugins 2>/dev/null

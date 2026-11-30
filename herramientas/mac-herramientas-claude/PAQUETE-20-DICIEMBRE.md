@@ -3,7 +3,7 @@
 Un solo punto de entrada. Sale de las guias oficiales de cada proyecto.
 Nada esta probado en ejecucion todavia.
 
-## Contenido (7 piezas)
+## Contenido (6 piezas, cada una independiente)
 
 | # | Pieza | Que es | Guia |
 |---|---|---|---|
@@ -13,7 +13,6 @@ Nada esta probado en ejecucion todavia.
 | 4 | skilspector | Escaner de seguridad de skills (NVIDIA) | INSTALAR.md, seccion 3 |
 | 5 | agent-reach | Acceso a Twitter, Reddit, YouTube, GitHub | INSTALAR.md, seccion 4 |
 | 6 | Qwen-MM-Plugins | Capacidades multimodales (Alibaba) | QWEN-MM-PLUGINS.md |
-| 7 | "el otro" | Aquel con el que se quiere integrar Qwen | PREGUNTAR al usuario con cual |
 
 ## Orden recomendado
 1. Conectar el Mac a la sesion (list_computer_folders + request_computer_folder).
@@ -23,7 +22,6 @@ Nada esta probado en ejecucion todavia.
 5. FreeLLMAPI (preguntar chip: arm64 o x64).
 6. agent-reach (leer antes su docs/install.md y contar que hara).
 7. Qwen-MM-Plugins: leer install.sh, `--dry-run`, empezar solo por `core`.
-8. Integrar Qwen con "el otro" (aclarar cual).
 
 ## Reglas
 - Claves (DASHSCOPE_API_KEY y demas): nunca por el chat; las pone el usuario en su terminal.
