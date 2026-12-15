@@ -1474,6 +1474,8 @@
       <button class="chip" data-country="México">México</button>
       <button class="chip" data-country="Rusia">Rusia</button>
       <button class="chip" data-country="Guyana">Guyana</button>
+      <button class="chip" data-country="Brasil">Brasil</button>
+      <button class="chip" data-country="Uruguay">Uruguay</button>
       <button class="chip" data-country="Otro">🌍 Otro país</button>
     </div>
 
@@ -2088,7 +2090,7 @@ const DEVICE_ID = getDeviceId();
 const PERFIL_KEY = 'puentes_perfil';
 
 // Los paises que hoy tienen ficha propia en Tramites. El resto cae en "Otro".
-const PAISES_CON_FICHA = ['España', 'EEUU', 'México', 'Rusia', 'Guyana'];
+const PAISES_CON_FICHA = ['España', 'EEUU', 'México', 'Rusia', 'Guyana', 'Brasil', 'Uruguay'];
 
 const PAISES_PERFIL = [
   { id:'España', txt:'España'  },
@@ -2096,6 +2098,8 @@ const PAISES_PERFIL = [
   { id:'México', txt:'México'  },
   { id:'Rusia',  txt:'Rusia'   },
   { id:'Guyana', txt:'Guyana'  },
+  { id:'Brasil', txt:'Brasil'  },
+  { id:'Uruguay',txt:'Uruguay' },
   { id:'Otro',   txt:'🌍 Otro país' },
   { id:'Cuba',   txt:'Sigo en Cuba' },
 ];
@@ -2277,6 +2281,20 @@ const tramitesData = {
     {tag:"Entrada", title:"¿Hace falta visado para entrar a Guyana con pasaporte cubano? Las fuentes no coinciden", desc:"La lista oficial de la Cancillería de Guyana (actualizada el 17 de julio de 2025) solo exime de visado a los cubanos con pasaporte diplomático, oficial o de servicio; con pasaporte ordinario, según esa lista, hace falta visado. En cambio, la Organización Internacional para las Migraciones y la prensa de 2026 informan de que en la práctica los cubanos entran sin visado para estancias cortas. Antes de comprar el pasaje, confírmalo con la Embajada de Guyana en La Habana (Quinta Avenida n.º 4205, entre 42 y 44, Miramar; teléfono +53 7204 2249) o con tu aerolínea.", date:"nov 2026", source:"https://www.minfor.gov.gy/visa-information", verificado:true},
     {tag:"Residencia", title:"Visados, prórrogas y permisos de entrada (landing permit) por internet", desc:"El Ministerio del Interior de Guyana (Ministry of Home Affairs) tramita en línea, con su plataforma Immigration Support Services, los visados de visita, negocios, empleo y estudios, las prórrogas de esos visados y los permisos de entrada (landing permit) por negocios, empleo o estudios. Hay que crear una cuenta y subir los documentos que pide cada trámite. Está en inglés.", date:"nov 2026", source:"https://moha.gov.gy/", verificado:true},
   ],
+  // Brasil y Uruguay, comprobado el 2026-12-15. Los dos paises con mas
+  // solicitudes de refugio de cubanos. Fuentes: Ministerio de Justicia de
+  // Brasil (gov.br), Ley 9.474 (planalto.gov.br), ACNUR, IMPO y gub.uy.
+  "Brasil": [
+    {tag:"Refugio", title:"Nuevo puesto de la Policía Federal en Bonfim (Roraima), en la frontera con Guyana", desc:"El 10 de diciembre de 2026 se inauguró en Bonfim un Puesto Avanzado de la Policía Federal para atender a migrantes y refugiados. Lo pusieron en marcha ACNUR, la Policía Federal y el Ministerio de Justicia, con apoyo del Gobierno de Suiza. Según ACNUR, amplía el acceso a los servicios y procedimientos de protección internacional justo donde se entra desde Guyana; antes había que recorrer unos 120 km hasta Boa Vista para regularizarse. En redes se dice que allí la solicitud de refugio sale hecha en hora y media: el comunicado oficial no da horarios ni tiempos de espera, así que no lo podemos confirmar. Lo que sí es seguro: pedir refugio en Brasil es gratis y no necesita abogado ni gestor.", date:"dic 2026", source:"https://www.acnur.org/br/node/4538", verificado:true},
+    {tag:"Refugio", title:"Cómo pedir refugio en Brasil, paso a paso", desc:"1) Crea tu usuario en el Sisconare, la plataforma del Ministerio de Justicia. 2) Entra, ve a «solicitações» y elige «Solicitação de Refúgio». 3) Rellena el formulario (se puede responder en español) y, en el icono de la campana, elige «finalização de solicitação». 4) Apunta el número de control. 5) Pide cita en la Policía Federal de tu zona, con los mismos datos que pusiste en el Sisconare. 6) Ve a la cita 15 minutos antes, con todos los documentos que tengas y el número de control. Cada familiar que también pida refugio necesita su propia cita. Ojo: la solicitud solo tiene efecto después de pasar por la Policía Federal. Desde entonces, entra al Sisconare al menos una vez cada 30 días: es por ahí por donde te avisan.", date:"dic 2026", source:"https://www.gov.br/mj/pt-br/assuntos/seus-direitos/refugio/servicos/pedir-refugio", verificado:true},
+    {tag:"Derechos", title:"Entrar sin papeles no te impide pedir refugio, y el protocolo te deja trabajar", desc:"La Ley de Refugio de Brasil (Ley 9.474 de 1997) dice que la entrada irregular al país no impide pedir refugio (artículo 8) y que nadie puede ser devuelto a una frontera donde su vida o libertad corran peligro (artículo 7). Al recibir la solicitud, la Policía Federal entrega un protocolo que autoriza a quedarse en Brasil, a ti y a tu familia, hasta que se decida el caso, y con ese protocolo se puede sacar la carteira de trabalho (permiso de trabajo) provisional (artículo 21).", date:"dic 2026", source:"https://www.planalto.gov.br/ccivil_03/leis/l9474.htm", verificado:true},
+    {tag:"Refugio", title:"El protocolo de refugio se renueva cada año: si se te pasa, pierdes el caso", desc:"Mientras el CONARE no decida tu solicitud, el protocolo hay que renovarlo todos los años en la Policía Federal, llevando el último que te dieron (comprueba si hace falta cita). Si no lo renuevas en los 6 meses siguientes a que venza, el proceso se cierra sin que nadie lo estudie y quedas en situación irregular. Si pediste refugio antes de 2019 y no estás en el Sisconare, regístrate ahí para no perder tu puesto en la fila.", date:"dic 2026", source:"https://www.gov.br/mj/pt-br/assuntos/seus-direitos/refugio/servicos/renovar-protocolo-de-refugio", verificado:true},
+  ],
+  "Uruguay": [
+    {tag:"Residencia", title:"Nueva residencia permanente para solicitantes de refugio que llegaron antes de 2026 (Decreto 239/026)", desc:"Es para quien entró a Uruguay antes del 1 de enero de 2026 por un puesto de control migratorio habilitado y, o bien tiene una solicitud de refugio abierta y renuncia a ella, o bien se la denegaron de forma definitiva. Además no debe tener impedimentos legales ni otra vía para hacerse residente. Se pide ante la Dirección Nacional de Migración con: foto carné; documento de identidad vigente; antecedentes penales del país donde viviste los 5 años antes de llegar, si estuviste allí más de 180 días; prueba de medios de vida (historia laboral del BPS o certificado notarial de menos de 180 días, con ingresos por encima del salario mínimo, propios o de tu familia residente); y el certificado de vacunas uruguayo. La renuncia al refugio se firma al iniciar el trámite y te deben explicar sus consecuencias, pero el decreto deja claro que más adelante puedes volver a pedir refugio. Mientras se resuelve te dan un documento provisorio. Migración puede eximir de papeles de Cuba cuando no se pueden conseguir (falta de consulado, costos altos, motivos humanitarios). El decreto se publicó el 26 de octubre de 2026 y entra en vigor 90 días después, a finales de enero de 2027; desde ese día hay 12 meses para pedirla, prorrogables una vez otros 12. El decreto no fija ningún costo. Si llegaste a partir del 1 de enero de 2026, esta vía no es para ti.", date:"dic 2026", source:"https://impo.com.uy/bases/decretos/239-2026", verificado:true},
+    {tag:"Refugio", title:"Cómo pedir refugio en Uruguay", desc:"Tienes que estar dentro de Uruguay: no se puede pedir desde un consulado en el exterior. Se pide al llegar, en la frontera o el aeropuerto, ante Migración; en Montevideo, en la Secretaría Permanente de la Comisión de Refugiados (CORE), que funciona en el Ministerio de Relaciones Exteriores y en el SEDHU; y en el resto del país, en la oficina de Migración más cercana. Después se formaliza por correo a la CORE con el formulario de solicitud (rellénalo tú, cada caso es distinto), tu documento de identidad o la razón por la que no lo tienes, por qué saliste de tu país y tus datos de contacto. La CORE te manda una Constancia de Solicitante de Refugio y más adelante te cita a una entrevista. Es gratis y personal: no necesitas gestores. Lo que cuentes es confidencial y no se comparte con las autoridades cubanas. Si te deniegan, solo puedes recurrir con abogado y dentro de los 10 días hábiles desde que te notifican.", date:"dic 2026", source:"https://help.unhcr.org/uruguay/como-solicitar-refugio/como-solicitar-la-condicion-de-refugiado/", verificado:true},
+    {tag:"Documentos", title:"La cédula de solicitante de refugio: primero el certificado de Migración (gratis)", desc:"Con la constancia de la CORE se pide por internet, en gub.uy, el certificado migratorio que permite sacar la cédula uruguaya por primera vez. Hace falta: la constancia de solicitud de refugio, el certificado de vacunas con el esquema uruguayo y la fecha de vigencia impresa, y tu pasaporte o documento de identidad (si no tienes ninguno, la denuncia policial). El certificado es gratuito. Cuando está listo te llega un correo y ya puedes pedir turno para la cédula en Identificación Civil (DNIC) o en Abitab o Redpagos. Con la cédula puedes trabajar de forma legal y usar la salud y la educación públicas. Migración en Montevideo: Misiones 1513, teléfono 2030 1856, de lunes a viernes de 9:00 a 15:00.", date:"dic 2026", source:"https://www.gub.uy/tramites/certificado-migratorio-emitir-documento-identidad-solicitantes-refugio", verificado:true},
+  ],
   "Otro": [
     {tag:"General", title:"Selecciona o solicita tu país", desc:"Si tu país no aparece, sugiérelo con el formulario de abajo.", date:"—", source:null, verificado:false},
   ],
@@ -2414,6 +2432,23 @@ const tramitesEnlaces = {
     { icono: '🏛️', nombre: 'Ministerio del Interior (inmigración)', url: 'https://moha.gov.gy/' },
     { icono: '🇨🇺', nombre: 'Embajada de Cuba en Guyana (pasaporte cubano)', url: 'https://misiones.cubaminrex.cu/en/guyana' },
   ],
+  // Brasil, comprobado el 2026-12-15. El Sisconare (sisconare.mj.gov.br) no
+  // abrio desde este entorno (error del servidor), asi que no va como boton:
+  // la pagina del Ministerio de Justicia lo enlaza en el primer paso. Las
+  // paginas de la Embajada de Cuba en Brasil y en Uruguay tampoco se pudieron
+  // abrir; queda el directorio general de consulados, mas abajo.
+  "Brasil": [
+    { icono: '📝', nombre: 'Pedir refugio paso a paso (Ministerio de Justicia)', url: 'https://www.gov.br/mj/pt-br/assuntos/seus-direitos/refugio/servicos/pedir-refugio' },
+    { icono: '🔄', nombre: 'Renovar el protocolo de refugio', url: 'https://www.gov.br/mj/pt-br/assuntos/seus-direitos/refugio/servicos/renovar-protocolo-de-refugio' },
+    { icono: '📜', nombre: 'Ley de Refugio de Brasil (Ley 9.474)', url: 'https://www.planalto.gov.br/ccivil_03/leis/l9474.htm' },
+  ],
+  // Uruguay, comprobado el 2026-12-15.
+  "Uruguay": [
+    { icono: '🪪', nombre: 'Certificado para la cédula de solicitante de refugio (Migración)', url: 'https://www.gub.uy/tramites/certificado-migratorio-emitir-documento-identidad-solicitantes-refugio' },
+    { icono: '🏠', nombre: 'Residencia por arraigo: Decreto 239/026', url: 'https://impo.com.uy/bases/decretos/239-2026' },
+    { icono: '🛂', nombre: 'Residencia legal (Dirección Nacional de Migración)', url: 'https://www.gub.uy/tramites/residencia-legal' },
+    { icono: '📝', nombre: 'Cómo pedir refugio en Uruguay (ACNUR)', url: 'https://help.unhcr.org/uruguay/como-solicitar-refugio/como-solicitar-la-condicion-de-refugiado/' },
+  ],
   "Otro": [],
 };
 
@@ -2431,6 +2466,8 @@ const citaPreviaData = {
   "México": "https://www.inm.gob.mx/mpublic/publico/inm-tramites.html",
   "Rusia": "https://www.gosuslugi.ru/",
   "Guyana": "https://eservices.iss.gov.gy/",
+  "Brasil": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/refugio/servicos/pedir-refugio",
+  "Uruguay": "https://www.gub.uy/tramites/certificado-migratorio-emitir-documento-identidad-solicitantes-refugio",
   "Otro": null,
 };
 
@@ -2440,6 +2477,9 @@ const gacetaOficialData = {
   "México": { nombre: "DOF (Diario Oficial de la Federación)", url: "https://www.dof.gob.mx" },
   "Rusia": { nombre: "Portal Oficial de Información Jurídica", url: "https://publication.pravo.gov.ru" },
   "Guyana": { nombre: "Official Gazette of Guyana (boletín oficial)", url: "https://officialgazette.gov.gy/" },
+  // Brasil sin boletin: el Diario Oficial da Uniao (in.gov.br) no abrio desde aqui.
+  "Brasil": null,
+  "Uruguay": { nombre: "IMPO (Diario Oficial de Uruguay)", url: "https://www.impo.com.uy/" },
   "Otro": null,
 };
 
@@ -4136,13 +4176,13 @@ const guias = [
     pregunta:'¿Cómo envío dinero a Cuba?',
     respuesta:'Qué cobra cada proveedor, cuánto tarda y por qué no se puede cobrar en la misma moneda.',
     href:'/guias/como-enviar-dinero-a-cuba/',
-    paises:['España','EEUU','México','Rusia','Guyana','Otro','Cuba'],
+    paises:['España','EEUU','México','Rusia','Guyana','Brasil','Uruguay','Otro','Cuba'],
   },
   {
     pregunta:'¿Dónde renuevo el pasaporte cubano?',
     respuesta:'El consulado que te toca según dónde vivas, con el directorio oficial de los 127 países.',
     href:'/guias/donde-renovar-pasaporte-cubano/',
-    paises:['España','EEUU','México','Rusia','Guyana','Otro'],
+    paises:['España','EEUU','México','Rusia','Guyana','Brasil','Uruguay','Otro'],
   },
   {
     pregunta:'¿Qué necesito para el arraigo social en España?',
@@ -4157,10 +4197,16 @@ const guias = [
     paises:['EEUU'],
   },
   {
+    pregunta:'¿Cómo pido refugio en Brasil o Uruguay siendo cubano?',
+    respuesta:'Los pasos, los papeles y la nueva residencia por arraigo de Uruguay.',
+    href:'/guias/como-pedir-refugio-brasil-uruguay/',
+    paises:['Brasil','Uruguay','Cuba'],
+  },
+  {
     pregunta:'¿Qué puedo llevar a Cuba sin pagar aduana?',
     respuesta:'Lo que dicen las resoluciones vigentes sobre alimentos, aseo y medicamentos.',
     href:'/guias/que-puedo-llevar-a-cuba/',
-    paises:['España','EEUU','México','Rusia','Guyana','Otro','Cuba'],
+    paises:['España','EEUU','México','Rusia','Guyana','Brasil','Uruguay','Otro','Cuba'],
   },
 ];
 
