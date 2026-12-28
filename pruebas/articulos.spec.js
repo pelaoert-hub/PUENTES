@@ -13,6 +13,7 @@
 const { test, expect } = require('@playwright/test');
 
 const ARTICULOS = [
+  'cuba-hoy-herido-onu-consulado-vuelos-28-diciembre-2026',
   'ataque-estados-unidos-cuba-28-diciembre-2026',
   '1492-el-encuentro-que-cambio-cuba',
   '1933-la-revolucion-y-los-textos-del-34',
