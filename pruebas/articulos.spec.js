@@ -13,6 +13,7 @@
 const { test, expect } = require('@playwright/test');
 
 const ARTICULOS = [
+  'ataque-estados-unidos-cuba-28-diciembre-2026',
   '1492-el-encuentro-que-cambio-cuba',
   '1933-la-revolucion-y-los-textos-del-34',
   '1952-el-golpe-y-los-estatutos',
