@@ -13,6 +13,7 @@
 const { test, expect } = require('@playwright/test');
 
 const ARTICULOS = [
+  'cuba-hoy-conversaciones-copa-vuelos-onu-30-diciembre-2026',
   'cuba-hoy-consulado-espana-vuelos-onu-29-diciembre-2026',
   'cuba-hoy-satelite-union-europea-reino-unido-29-diciembre-2026',
   'cuba-hoy-aviso-viaje-american-mediacion-29-diciembre-2026',
