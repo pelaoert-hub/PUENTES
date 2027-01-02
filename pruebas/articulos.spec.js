@@ -13,6 +13,7 @@
 const { test, expect } = require('@playwright/test');
 
 const ARTICULOS = [
+  'cuba-hoy-posible-segundo-ataque-embajada-vuelos-2-enero-2027',
   'cuba-hoy-trump-tropas-dialogo-onu-vuelos-1-enero-2027',
   'cuba-hoy-contactos-embajada-air-europa-vuelos-31-diciembre-2026',
   'cuba-hoy-conversaciones-copa-vuelos-onu-30-diciembre-2026',
